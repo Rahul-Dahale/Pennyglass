@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.png" alt="Pennyglass" width="100%"/></p>
 
 <h1 align="center">Pennyglass</h1>
-<p align="center"><b>A glass-style expense tracker and budget app for Android.</b><br/>
+<p align="center"><b>Expense tracker and budget app for Android.</b><br/>
 Scan barcodes and bills, split costs with friends, track recharges, travel and fuel, and make it yours in any colour.</p>
 
 <p align="center">
-  <a href="https://github.com/Rahul-Dahale/Pennyglass/releases/latest/download/Pennyglass.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-Pennyglass.apk-1F6FE0?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/></a>
+  <a href="https://github.com/Rahul-Dahale/Pennyglass/releases/download/v0.0.1/Pennyglass.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-Pennyglass.apk-1F6FE0?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/></a>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?logo=android&logoColor=white"/>
@@ -46,18 +46,6 @@ Scan barcodes and bills, split costs with friends, track recharges, travel and f
 
 ## 🧱 Built with
 Kotlin · Jetpack Compose (Material 3) · Room (KSP) · CameraX · ML Kit barcode scanning · ML Kit text recognition
-
-## 🗂 Structure
-```
-app/src/main/java/com/pennyglass/
-├── MainActivity.kt     navigation, add-money, action sheet
-├── data/               Room database, categories, appearance settings
-└── ui/                 theme and glass components, Home, Activity, Expense editor, Grocery, Bill scan, Split, Budget, Settings
-```
-
-## ℹ️ How it counts money
-`Fund = money added + money received back − expenses − money lent to friends`.
-When you split a bill you pay all of it from your fund: your share becomes an expense, and each friend's share is recorded as money they owe you until they pay it back.
 
 ## 📄 License
 MIT. Created by **Rahul Dahale** · [github.com/Rahul-Dahale/Pennyglass](https://github.com/Rahul-Dahale/Pennyglass)
