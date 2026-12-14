@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_bg_blue">#14233F</color>
+    <color name="ic_bg_indigo">#1A143F</color>
+    <color name="ic_bg_violet">#2F143F</color>
+    <color name="ic_bg_pink">#3F1426</color>
+    <color name="ic_bg_red">#3F1A14</color>
+    <color name="ic_bg_amber">#3F3114</color>
+    <color name="ic_bg_green">#143F2B</color>
+    <color name="ic_bg_teal">#143D3F</color>
+</resources>
