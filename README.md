@@ -4,9 +4,14 @@
 <p align="center"><b>Expense tracker and budget app for Android.</b><br/>
 Scan barcodes and bills, split costs with friends, track recharges, travel and fuel, and make it yours in any colour.</p>
 
+
+
 <p align="center">
   <a href="https://github.com/Rahul-Dahale/Pennyglass/releases/download/v0.0.1/Pennyglass.apk"><img src="https://img.shields.io/badge/%E2%AC%87%20Download-Pennyglass.apk-1F6FE0?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/></a>
 </p>
+
+
+
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?logo=android&logoColor=white"/>
   <img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white"/>
