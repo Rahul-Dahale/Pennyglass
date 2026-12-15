@@ -43,13 +43,7 @@ Scan barcodes and bills, split costs with friends, track recharges, travel and f
 1. Tap **Download Pennyglass.apk** above (or open the [latest release](https://github.com/Rahul-Dahale/Pennyglass/releases/latest)).
 2. Open the file on your Android phone and allow **Install unknown apps** if asked.
 
-## 🚀 Build it yourself
-1. Install [Android Studio](https://developer.android.com/studio). Set **Settings → Build Tools → Gradle → Gradle JDK** to **17 or 21**.
-2. `git clone https://github.com/Rahul-Dahale/Pennyglass.git`
-3. Open the folder in Android Studio, let Gradle sync, and press **Run**.
-4. To make an installable file: **Build → Build APK(s)** (`app/build/outputs/apk/debug/app-debug.apk`).
-
-## 🧱 Built with
+## 🚀 Built with
 Kotlin · Jetpack Compose (Material 3) · Room (KSP) · CameraX · ML Kit barcode scanning · ML Kit text recognition
 
 ## 📄 License
