@@ -3,6 +3,8 @@
 <img src="docs/banner.png" alt="Pennyglass" width="100%"/>
 
 <br>
+<p></p>
+
 <img src="app/src/main/res/drawable-nodpi/logo_blue.png" width="110" alt="Pennyglass icon"/>
 </br>
 
