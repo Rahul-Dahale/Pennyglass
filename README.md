@@ -1,5 +1,10 @@
 <p align="center"><img src="docs/banner.png" alt="Pennyglass" width="100%"/></p>
 
+<br>
+
+<img src="app/src/main/res/drawable-nodpi/logo_teal.png" width="110" alt="Pennyglass icon"/>
+</br>
+
 <h1 align="center">Pennyglass</h1>
 <p align="center"><b>Expense tracker and budget app for Android.</b><br/>
 Scan barcodes and bills, split costs with friends, track recharges, travel and fuel, and make it yours in any colour.</p>
