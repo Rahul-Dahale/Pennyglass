@@ -1,8 +1,9 @@
+<br>
 <p align="center"><img src="docs/banner.png" alt="Pennyglass" width="100%"/></p>
 
 <br>
 
-<img src="app/src/main/res/drawable-nodpi/logo_teal.png" width="110" alt="Pennyglass icon"/>
+<img src="app/src/main/res/drawable-nodpi/logo_blue.png" width="110" alt="Pennyglass icon"/>
 </br>
 
 <h1 align="center">Pennyglass</h1>
